@@ -12,7 +12,7 @@ python scripts/build_ltmd_u1_longitudinal_dataset.py \
 python -m pytest -q tests/test_build_ltmd_u1_longitudinal_dataset.py
 ```
 
-El workflow `.github/workflows/test-ltmd-analytics.yml` ejecuta ambas acciones contra archivos **reales** bajo CI y publica un artefacto descargable temporal. No se accede a SQLite, OCR, PDF o JPEG originales.
+El workflow `.github/workflows/test-ltmd-analytics.yml` ejecuta ambas acciones contra archivos **reales** bajo CI sin subir los resultados como artefactos. No se accede a SQLite, OCR, PDF o JPEG originales.
 
 ## Universo y cobertura
 

@@ -7,7 +7,7 @@
 
 ## Fuentes y autenticidad
 
-- Original preservado **fuera del repositorio público**: `ltmd_u1_corpus_analytics_manifest_0_1.json` dentro de Drive → LTMD-U1 corpus FTRL privado → `00_CANON_y_manifiestos/05_ANALYTICS_PRIVATE`.
+- Original preservado **fuera del repositorio público** en el expediente privado autorizado. No se incluye su ubicación interna.
 - Huella SHA-256 del original cotejada con `data/research/ltmd_u1_corpus_analytics_manifest_summary_0_1.json`: `0966bba7bdd7410476e0eec42a3a5257a18994e8754666a649243b7fc4dda13a`.
 - Índice Universal referido en ambos manifiestos: `aec55cc7dd83c2e1e22d26e3baf8f7ca2e35e32898827ec84e6222edd4bcf7a2`. Esta igualdad documental **no reejecuta** el índice privado FTS5.
 - Fuentes públicas: `data/analytics/ltmd_analytics_indigenous_strata_0_1.csv`, `ltmd_analytics_indigenous_generation_0_1.csv` y `ltmd_analytics_indigenous_manifest_0_1.json`. Se verifican SHA y normalización legítima LF/CRLF.
